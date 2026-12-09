@@ -1,0 +1,24 @@
+{
+  "name": "monify-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node --env-file=.env dist/index.js",
+    "dev": "node --env-file=.env --import tsx src/index.ts",
+    "start:http": "node --env-file=.env dist/http.js",
+    "dev:http": "node --env-file=.env --import tsx src/http.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "vitest": "^4.1.12"
+  }
+}
